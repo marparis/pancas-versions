@@ -1,0 +1,9 @@
+{
+  "version": "0.1.3",
+  "date": "2026-12-13",
+  "notes": "Nouvel espace Webtoons : adapter une histoire en bande verticale, avec ou sans IA, et l'exporter en images.",
+  "fichier": "Pancas-0.1.3-installation.exe",
+  "taille": 9972556,
+  "sha256": "fb740a4edab23524b5cf31f4b73294162de63c81dd0b8a289f20557792dc25c3",
+  "signature": "328b009d93cc453c2339ac0e1b8e44dae7907b4e5e306ca17db303b0d8235e363da7be6aa6be975f84fe70b3013a5cd0eb3919a75cd5e1b20f9644cc01409102"
+}
